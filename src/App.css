@@ -1,5 +1,5 @@
 /* PAGE */
-/* simple styles so the layout is easy to explain */
+/* style of the page */
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #f7f6f3; color: #1c1c1c; line-height: 1.5; }
 #root { min-height: 100vh; }
