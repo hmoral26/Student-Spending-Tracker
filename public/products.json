@@ -1,0 +1,782 @@
+[
+  {
+    "name": "Coca-Cola Original Taste Soda",
+    "brand": "Coca-Cola",
+    "size": "6 x 16.9 fl oz bottles",
+    "price": 8.69,
+    "currency": "USD",
+    "date": "2026-08-20",
+    "store": "Draeger's (Los Altos, CA)",
+    "source": "https://huggingface.co/datasets/openfoodfacts/open-prices/viewer/default/prices?p=3058",
+    "priceKind": "product-price",
+    "aliases": [
+      "Coke"
+    ],
+    "barcode": "0049000024685"
+  },
+  {
+    "name": "Coca-Cola Zero Sugar Cola",
+    "brand": "Coca-Cola",
+    "size": "6 x 16.9 fl oz bottles",
+    "price": 8.69,
+    "currency": "USD",
+    "date": "2026-08-20",
+    "store": "Draeger's (Los Altos, CA)",
+    "source": "https://huggingface.co/datasets/openfoodfacts/open-prices/viewer/default/prices?p=3058",
+    "priceKind": "product-price",
+    "aliases": [
+      "Coke Zero"
+    ],
+    "barcode": "0049000045840"
+  },
+  {
+    "name": "Maruchan Ramen Noodle Soup Chicken Flavor",
+    "brand": "Maruchan",
+    "size": "85 g",
+    "price": 0.3,
+    "currency": "USD",
+    "date": "2024-08-11",
+    "store": "WinCo Foods (Gilbert, AZ)",
+    "source": "https://huggingface.co/datasets/openfoodfacts/open-prices/viewer/default/prices?p=1",
+    "priceKind": "product-price",
+    "aliases": [
+      "noodles",
+      "ramen"
+    ],
+    "barcode": "0041789002113"
+  },
+  {
+    "name": "Simply Orange High-Pulp Orange Juice",
+    "brand": "Simply",
+    "size": "52 fl oz bottle",
+    "price": 4.49,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Walmart Business online listing",
+    "source": "https://business.walmart.com/ip/Simply-Non-GMO-High-Pulp-Orange-Juice-52-fl-oz-Bottle/271630660",
+    "priceKind": "product-price",
+    "aliases": [
+      "juice",
+      "OJ"
+    ]
+  },
+  {
+    "name": "Simply Orange Pulp-Free Orange Juice",
+    "brand": "Simply",
+    "size": "52 fl oz bottle",
+    "price": 3.98,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Walmart online listing",
+    "source": "https://www.walmart.com/ip/959033640",
+    "priceKind": "product-price",
+    "aliases": [
+      "juice",
+      "OJ"
+    ]
+  },
+  {
+    "name": "Pepsi Cola Soda Pop",
+    "brand": "Pepsi",
+    "size": "12-pack, 12 fl oz cans",
+    "price": 8.97,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Walmart online listing",
+    "source": "https://www.walmart.com/ip/16785027",
+    "priceKind": "product-price"
+  },
+  {
+    "name": "Sprite Lemon-Lime Soda",
+    "brand": "Sprite",
+    "size": "20 fl oz bottle",
+    "price": 2.79,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-12953480",
+    "priceKind": "product-price",
+    "aliases": [
+      "soda"
+    ]
+  },
+  {
+    "name": "Doritos Nacho Cheese Tortilla Chips",
+    "brand": "Doritos",
+    "size": "9.25 oz bag",
+    "price": 4.59,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-14930889",
+    "priceKind": "product-price",
+    "aliases": [
+      "chips"
+    ]
+  },
+  {
+    "name": "Doritos Nacho Cheese Party Size Tortilla Chips",
+    "brand": "Doritos",
+    "size": "14.5 oz bag",
+    "price": 6.69,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-13319564",
+    "priceKind": "product-price",
+    "aliases": [
+      "chips"
+    ]
+  },
+  {
+    "name": "Cheez-It Original Baked Snack Crackers",
+    "brand": "Cheez-It",
+    "size": "12.4 oz box",
+    "price": 3.87,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Walmart.com listing",
+    "source": "https://www.walmart.com/ip/42124218",
+    "priceKind": "product-price",
+    "aliases": [
+      "crackers"
+    ]
+  },
+  {
+    "name": "General Mills Honey Nut Cheerios",
+    "brand": "Cheerios",
+    "size": "18.8 oz box",
+    "price": 5.29,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/s/cheerio%2Bcereal",
+    "priceKind": "product-price",
+    "aliases": [
+      "cereal"
+    ]
+  },
+  {
+    "name": "General Mills Original Cheerios",
+    "brand": "Cheerios",
+    "size": "8.9 oz box",
+    "price": 3.29,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/s/cheerio%2Bcereal",
+    "priceKind": "product-price",
+    "aliases": [
+      "cereal"
+    ]
+  },
+  {
+    "name": "General Mills Multi Grain Cheerios",
+    "brand": "Cheerios",
+    "size": "18 oz box",
+    "price": 5.29,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-81875320",
+    "priceKind": "product-price",
+    "aliases": [
+      "cereal"
+    ]
+  },
+  {
+    "name": "General Mills Honey Nut Cheerios",
+    "brand": "Cheerios",
+    "size": "10.8 oz box",
+    "price": 3.29,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/s/cheerio%2Bcereal",
+    "priceKind": "product-price",
+    "aliases": [
+      "cereal"
+    ]
+  },
+  {
+    "name": "General Mills Apple Cinnamon Cheerios",
+    "brand": "Cheerios",
+    "size": "19 oz box",
+    "price": 5.29,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-81877852",
+    "priceKind": "product-price",
+    "aliases": [
+      "cereal"
+    ]
+  },
+  {
+    "name": "Cheerios Protein Strawberry Breakfast Cereal",
+    "brand": "Cheerios",
+    "size": "15 oz box",
+    "price": 5.29,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-92789130",
+    "priceKind": "product-price",
+    "aliases": [
+      "cereal"
+    ]
+  },
+  {
+    "name": "General Mills Cheerios Oat Crunch Oats & Honey",
+    "brand": "Cheerios",
+    "size": "24 oz box",
+    "price": 5.29,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-81877842",
+    "priceKind": "product-price",
+    "aliases": [
+      "cereal"
+    ]
+  },
+  {
+    "name": "Honest Kids Organic Apple Juice Drink",
+    "brand": "Honest Kids",
+    "size": "8 x 6 fl oz boxes",
+    "price": 4.49,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/honest-kids-organic-apple-juice-drink-8pk-6-fl-oz-box/-/A-52270091",
+    "priceKind": "product-price",
+    "aliases": [
+      "juice"
+    ]
+  },
+  {
+    "name": "Simply Lemonade",
+    "brand": "Simply",
+    "size": "52 fl oz bottle",
+    "price": 2.99,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/simply-lemonade-52-fl-oz/-/A-13183166",
+    "priceKind": "product-price",
+    "aliases": [
+      "juice"
+    ]
+  },
+  {
+    "name": "Simply Strawberry Lemonade",
+    "brand": "Simply",
+    "size": "52 fl oz bottle",
+    "price": 2.99,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/simply-lemonade-with-strawberry-juice-52-fl-oz/-/A-51624049",
+    "priceKind": "product-price",
+    "aliases": [
+      "juice",
+      "lemonade"
+    ]
+  },
+  {
+    "name": "Tropicana Pure Premium Pulp Free Orange Juice",
+    "brand": "Tropicana",
+    "size": "46 fl oz bottle",
+    "price": 4.19,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/tropicana-pure-premium-pulp-free-orange-juice-46oz/-/A-90777455",
+    "priceKind": "product-price",
+    "aliases": [
+      "orange",
+      "juice"
+    ]
+  },
+  {
+    "name": "Minute Maid Fruit Punch Juice Drink",
+    "brand": "Minute Maid",
+    "size": "59 fl oz bottle",
+    "price": 1.99,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/minute-maid-fruit-punch-juice-59-fl-oz/-/A-13345476",
+    "priceKind": "product-price",
+    "aliases": [
+      "juice",
+      "fruit",
+      "punch"
+    ]
+  },
+  {
+    "name": "Capri Sun Pacific Cooler Juice Drink",
+    "brand": "Capri Sun",
+    "size": "10 x 6 fl oz pouches",
+    "price": 3.69,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/capri-sun-pacific-cooler-juice-pack-10pk-6-fl-oz-pouches/-/A-15041133",
+    "priceKind": "product-price",
+    "aliases": [
+      "juice"
+    ]
+  },
+  {
+    "name": "Capri Sun Fruit Punch Juice Drink",
+    "brand": "Capri Sun",
+    "size": "10 x 6 fl oz pouches",
+    "price": 3.69,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/capri-sun-fruit-punch-10pk-60-fl-oz/-/A-15041132",
+    "priceKind": "product-price",
+    "aliases": [
+      "juice"
+    ]
+  },
+  {
+    "name": "Simply Apple Juice",
+    "brand": "Simply",
+    "size": "52 fl oz bottle",
+    "price": 4.79,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/simply-apple-juice-52-fl-oz/-/A-13183167",
+    "priceKind": "product-price",
+    "aliases": [
+      "juice",
+      "apple"
+    ]
+  },
+  {
+    "name": "Simply Fruit Punch Juice Drink",
+    "brand": "Simply",
+    "size": "52 fl oz bottle",
+    "price": 2.99,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/simply-fruit-punch-juice-drink-52-fl-oz/-/A-17094344",
+    "priceKind": "product-price",
+    "aliases": [
+      "juice"
+    ]
+  },
+  {
+    "name": "Mott’s 100% Original Apple Juice",
+    "brand": "Mott’s",
+    "size": "64 fl oz bottle",
+    "price": 3.99,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/mott-s-100-original-apple-juice-64-fl-oz-bottle/-/A-13052005",
+    "priceKind": "product-price",
+    "aliases": [
+      "juice",
+      "apple"
+    ]
+  },
+  {
+    "name": "Dole 100% Pineapple Juice",
+    "brand": "Dole",
+    "size": "6 x 6 fl oz cans",
+    "price": 5.89,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/dole-100-pineapple-juice-6pk-6-fl-oz-cans/-/A-54360393",
+    "priceKind": "product-price",
+    "aliases": [
+      "juice",
+      "pineapple"
+    ]
+  },
+  {
+    "name": "Simply Raspberry Lemonade",
+    "brand": "Simply",
+    "size": "52 fl oz bottle",
+    "price": 2.99,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/simply-lemonade-with-raspberry-juice-52-fl-oz/-/A-13182511",
+    "priceKind": "product-price",
+    "aliases": [
+      "lemonade"
+    ]
+  },
+  {
+    "name": "Nature Valley Crunchy Oats & Honey Granola Bars",
+    "brand": "Nature Valley",
+    "size": "12 bars / 8.94 oz",
+    "price": 3.19,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/nature-valley-crunchy-oats-39-n-honey-granola-bars-12ct/-/A-12935981",
+    "priceKind": "product-price",
+    "aliases": [
+      "granola",
+      "snack"
+    ]
+  },
+  {
+    "name": "Nature Valley Crunchy Peanut Butter Granola Bars",
+    "brand": "Nature Valley",
+    "size": "6 packs / 8.94 oz",
+    "price": 3.19,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/nature-valley-crunchy-peanut-butter-granola-bars-6ct/-/A-12935936",
+    "priceKind": "product-price",
+    "aliases": [
+      "granola",
+      "snack"
+    ]
+  },
+  {
+    "name": "Nature Valley Sweet & Salty Peanut Granola Bars",
+    "brand": "Nature Valley",
+    "size": "12 bars / 14.4 oz",
+    "price": 5.49,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-15211177",
+    "priceKind": "product-price",
+    "aliases": [
+      "granola",
+      "snack"
+    ]
+  },
+  {
+    "name": "Nature Valley Sweet & Salty Dark Chocolate Peanut & Almond Bars",
+    "brand": "Nature Valley",
+    "size": "6 bars / 7.4 oz",
+    "price": 3.19,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/nature-valley-sweet-38-salty-dark-chocolate-peanut-38-almond-granola-bars-7-4oz-6ct/-/A-13026015",
+    "priceKind": "product-price",
+    "aliases": [
+      "granola",
+      "snack"
+    ]
+  },
+  {
+    "name": "Nature Valley Kids Layered Protein S’mores Bars",
+    "brand": "Nature Valley",
+    "size": "5 bars / 6.75 oz",
+    "price": 3.99,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/nature-valley-kids-layered-protein-s-39-mores-snack-bars-6-75oz-5ct/-/A-1006114392",
+    "priceKind": "product-price",
+    "aliases": [
+      "granola",
+      "snack"
+    ]
+  },
+  {
+    "name": "Nature Valley Peanut Butter Dark Chocolate Protein Bars",
+    "brand": "Nature Valley",
+    "size": "10 bars / 14.2 oz",
+    "price": 7.59,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/nature-valley-peanut-butter-dark-chocolate-protein-chewy-bars-14-2oz-10ct/-/A-14742167",
+    "priceKind": "product-price",
+    "aliases": [
+      "granola",
+      "snack"
+    ]
+  },
+  {
+    "name": "Oikos Triple Zero Vanilla Greek Yogurt",
+    "brand": "Oikos",
+    "size": "4 x 5.3 oz cups",
+    "price": 5.19,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-24013290",
+    "priceKind": "product-price",
+    "aliases": [
+      "yogurt"
+    ]
+  },
+  {
+    "name": "Chobani Plain Nonfat Greek Yogurt",
+    "brand": "Chobani",
+    "size": "32 oz tub",
+    "price": 5.99,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-13173299",
+    "priceKind": "product-price",
+    "aliases": [
+      "yogurt"
+    ]
+  },
+  {
+    "name": "Chobani Greek Yogurt Flip Cookie Dough",
+    "brand": "Chobani",
+    "size": "4 cups / 18 oz",
+    "price": 5.79,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-89293008",
+    "priceKind": "product-price",
+    "aliases": [
+      "yogurt"
+    ]
+  },
+  {
+    "name": "Oikos Pro Vanilla Greek Yogurt",
+    "brand": "Oikos",
+    "size": "4 cups / 21.2 oz",
+    "price": 6.29,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/c/yogurt-dairy-eggs-cheese-grocery/-/N-5xszf",
+    "priceKind": "product-price",
+    "aliases": [
+      "yogurt"
+    ]
+  },
+  {
+    "name": "YoCrunch Vanilla Yogurt with M&Ms",
+    "brand": "YoCrunch",
+    "size": "4 x 4 oz cups",
+    "price": 3.69,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-14909469",
+    "priceKind": "product-price",
+    "aliases": [
+      "yogurt"
+    ]
+  },
+  {
+    "name": "Oikos Pro Strawberry Banana Cultured Dairy Drink",
+    "brand": "Oikos",
+    "size": "7 fl oz bottle",
+    "price": 2.59,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-90253147",
+    "priceKind": "product-price",
+    "aliases": [
+      "yogurt",
+      "drink"
+    ]
+  },
+  {
+    "name": "Barilla Spaghetti",
+    "brand": "Barilla",
+    "size": "16 oz box",
+    "price": 1.89,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/barilla-spaghetti-pasta-16oz/-/A-13156213",
+    "priceKind": "product-price",
+    "aliases": [
+      "pasta"
+    ]
+  },
+  {
+    "name": "Barilla Penne",
+    "brand": "Barilla",
+    "size": "16 oz box",
+    "price": 1.89,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/barilla-penne-pasta-16oz/-/A-13156215",
+    "priceKind": "product-price",
+    "aliases": [
+      "pasta"
+    ]
+  },
+  {
+    "name": "Barilla Rotini",
+    "brand": "Barilla",
+    "size": "16 oz box",
+    "price": 1.89,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/barilla-rotini-pasta-16oz/-/A-13156094",
+    "priceKind": "product-price",
+    "aliases": [
+      "pasta"
+    ]
+  },
+  {
+    "name": "Barilla Protein+ Penne",
+    "brand": "Barilla",
+    "size": "14.5 oz box",
+    "price": 2.99,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-13156217",
+    "priceKind": "product-price",
+    "aliases": [
+      "pasta"
+    ]
+  },
+  {
+    "name": "Barilla Protein+ Spaghetti",
+    "brand": "Barilla",
+    "size": "14.5 oz box",
+    "price": 2.99,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-13156104",
+    "priceKind": "product-price",
+    "aliases": [
+      "pasta"
+    ]
+  },
+  {
+    "name": "Barilla Gluten Free Penne",
+    "brand": "Barilla",
+    "size": "12 oz box",
+    "price": 2.89,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-14922284",
+    "priceKind": "product-price",
+    "aliases": [
+      "pasta"
+    ]
+  },
+  {
+    "name": "Barilla Rustic Basil Pesto Sauce",
+    "brand": "Barilla",
+    "size": "6.5 oz jar",
+    "price": 3.49,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-50262000",
+    "priceKind": "product-price",
+    "aliases": [
+      "pesto",
+      "sauce"
+    ]
+  },
+  {
+    "name": "Campbell's Condensed Chicken Noodle Soup",
+    "brand": "Campbell's",
+    "size": "10.75 oz can",
+    "price": 1.59,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/campbell-s-condensed-chicken-noodle-soup/-/A-95174555",
+    "priceKind": "product-price",
+    "aliases": [
+      "noodles",
+      "soup"
+    ]
+  },
+  {
+    "name": "Campbell's Chunky Classic Chicken Noodle Soup",
+    "brand": "Campbell's",
+    "size": "18.6 oz can",
+    "price": 2.49,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-14770128",
+    "priceKind": "product-price",
+    "aliases": [
+      "noodles",
+      "soup"
+    ]
+  },
+  {
+    "name": "Campbell's Condensed Homestyle Chicken Noodle Soup",
+    "brand": "Campbell's",
+    "size": "10.5 oz can",
+    "price": 2.19,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-95174557",
+    "priceKind": "product-price",
+    "aliases": [
+      "noodles",
+      "soup"
+    ]
+  },
+  {
+    "name": "Campbell's Chicken Noodle Soup Microwaveable Cup",
+    "brand": "Campbell's",
+    "size": "15.4 oz cup",
+    "price": 1.99,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-14769150",
+    "priceKind": "product-price",
+    "aliases": [
+      "noodles",
+      "soup"
+    ]
+  },
+  {
+    "name": "Campbell's Chunky Creamy Chicken Noodle Soup",
+    "brand": "Campbell's",
+    "size": "18.8 oz can",
+    "price": 2.49,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-51107698",
+    "priceKind": "product-price",
+    "aliases": [
+      "noodles",
+      "soup"
+    ]
+  },
+  {
+    "name": "Campbell's Chicken Soup & Stars Pasta Sipping Soup",
+    "brand": "Campbell's",
+    "size": "10.75 oz cup",
+    "price": 2.29,
+    "currency": "USD",
+    "date": "2026-11-28",
+    "store": "Target.com listing",
+    "source": "https://www.target.com/p/-/A-14771310",
+    "priceKind": "product-price",
+    "aliases": [
+      "soup",
+      "noodles"
+    ]
+  }
+]
